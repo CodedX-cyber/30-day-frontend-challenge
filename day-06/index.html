@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+            <p>
+                <label for="fullname">Full name:</label>
+                <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" required placeholder="example@example.com">
+            </p>
+
+            <p>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required placeholder="************">
+            </p>
+
+            <p>
+                <label for="DoB">Date of Birth:</label>
+                <input type="date" id="DoB" name="DoB" required placeholder="dd/mm/yyyy">
+            </p>
+
+            <p>
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="courses">Courses:</label>
+                <select id="courses" name="courses">
+                    <option value="">Course dropdown</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="interests">Interests:</label>
+                <br>
+                <input type="checkbox" id="interests" name="interests" value="coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="interests" name="interests" value="design">
+                <label for="design">Design</label>
+
+                <input type="checkbox" id="interests" name="interests" value="ui/ux">
+                <label for="ui/ux">UI/UX</label>
+            </p>
+
+            <p>
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="8" cols="40"
+                    placeholder="We would like to know more about your interests..."></textarea>
+            </p>
+        </fieldset>
+    </form>
+</body>
+
+</html>
