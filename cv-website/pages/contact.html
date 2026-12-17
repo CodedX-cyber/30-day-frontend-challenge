@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A semantic HTML page showcasing my contact information, such as: phone and email.">
+    <meta name="author" content="Israel King-Alale">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>IK</text></svg>">
+    <title>Contact</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="education.html">Education</a>
+        </nav>
+        <h1>Contact Me</h1>
+    </header>
+
+    <main>
+        <section class="form">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Name">
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Email Address">
+                    </p>
+
+                    <p>
+                        <label for="inquiry">Inquiry:</label>
+                        <select id="inquiry" name="inquiry" required>
+                            <option value="">Choose an option</option>
+                            <option value="job-opportunity">Full-time / Contract (Mobile or Web Dev)</option>
+                            <option value="ai-evaluation">AI Training &amp; Data Analysis</option>
+                            <option value="freelancing">Freelance App or WebApp Project</option>
+                            <option value="collaboration">Technical Collaboration / Code Review</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Subject">
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                        <br>
+                        <textarea id="message" name="message" rows="8" cols="40" placeholder="Your Message"></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <section class="enquiry">
+            <h2>Direct Contact</h2>
+            <p>
+                For more enquiries, contact me on:
+            </p>
+
+            <p>
+                <a href="tel:+2349055183234">0905 518 3234</a>
+            </p>
+
+            <p>
+                <a href="mailto:kingalale@gmail.com">kingalale@gmail.com</a>
+            </p>
+        </section>
+
+        <aside>
+            <h3>Address</h3>
+            <ul>
+                <li><strong>Work Email:</strong> israel@ippointeractive.com</li>
+                <li><strong>Location:</strong> Abuja, Nigeria.</li>
+            </ul>
+        </aside>
+    </main>
+    <footer>
+        &copy; 2026 Israel King-Alale
+    </footer>
+</body>
+
+</html>
